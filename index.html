@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MFZBag — Tas Harian untuk Kuliah dan Kerja</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+</head>
+<body>
+
+  <header class="navbar">
+    <div class="container nav-content">
+      <a href="index.html" class="brand">MFZ<span>Bag.</span></a>
+      <nav aria-label="Navigasi Utama">
+        <ul class="nav-links">
+          <li><a href="index.html" class="active">Katalog</a></li>
+          <li><a href="keranjang.html">Keranjang <span id="cart-badge" class="badge">0</span></a></li>
+          <li><a href="riwayat.html">Riwayat Pesanan</a></li>
+          <li><a href="#kontak">Kontak</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <h1>Tas harian untuk kuliah dan kerja.</h1>
+          <p>Ransel, tote bag, sling bag, dan tas kerja dengan desain sederhana. Bahan kanvas water-repellent dan kulit sintetis.</p>
+          <div class="hero-actions">
+            <a href="#katalog-section" class="btn btn-primary">Lihat Koleksi</a>
+            <span class="promo-note">Gratis ongkir untuk belanja min. Rp 300.000</span>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <img src="https://images.unsplash.com/photo-1553062407-98eeb64c6a62?auto=format&fit=crop&w=800&q=80" alt="Koleksi tas MFZBag">
+        </div>
+      </div>
+    </section>
+
+    <section id="katalog-section" class="catalog-section container">
+      <div class="section-header">
+        <div>
+          <h2>Katalog Produk</h2>
+          <p>Pilih kategori atau cari tas yang kamu butuhkan.</p>
+        </div>
+        <div class="search-box">
+          <input type="search" id="search-input" placeholder="Cari tas (mis. ransel, kanvas)..." aria-label="Cari produk">
+        </div>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="Filter kategori tas">
+        <button class="filter-btn active" data-category="Semua">Semua Produk</button>
+        <button class="filter-btn" data-category="Ransel">Ransel</button>
+        <button class="filter-btn" data-category="Tote Bag">Tote Bag</button>
+        <button class="filter-btn" data-category="Sling Bag">Sling Bag</button>
+        <button class="filter-btn" data-category="Tas Kerja">Tas Kerja</button>
+      </div>
+
+      <div id="product-grid" class="product-grid"></div>
+    </section>
+  </main>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <footer class="footer" id="kontak">
+    <div class="container footer-content">
+      <div>
+        <strong>MFZBag.</strong>
+        <p>Tas harian dengan desain sederhana.</p>
+      </div>
+      <div>
+        <p>WhatsApp: 08791663964528</p>
+        <p>Email: fikrieza69@gmail.com</p>
+      </div>
+      <p class="copyright">&copy; 2026 MFZBag. Seluruh hak dilindungi.</p>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

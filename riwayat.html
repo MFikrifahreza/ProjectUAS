@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Riwayat Pesanan — MFZBag</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+</head>
+<body>
+
+  <header class="navbar">
+    <div class="container nav-content">
+      <a href="index.html" class="brand">MFZ<span>Bag.</span></a>
+      <nav aria-label="Navigasi Utama">
+        <ul class="nav-links">
+          <li><a href="index.html">Katalog</a></li>
+          <li><a href="keranjang.html">Keranjang <span id="cart-badge" class="badge">0</span></a></li>
+          <li><a href="riwayat.html" class="active">Riwayat Pesanan</a></li>
+          <li><a href="#kontak">Kontak</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container page-content">
+    <div class="page-header-row">
+      <div class="page-title">
+        <h1>Riwayat & Nota Pesanan</h1>
+        <p>Daftar pesanan yang sudah kamu buat.</p>
+      </div>
+      <button id="clear-history-btn" class="btn btn-outline">Hapus Semua Riwayat</button>
+    </div>
+
+    <section id="order-history-list" class="history-grid" aria-label="Daftar riwayat pesanan"></section>
+  </main>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <footer class="footer" id="kontak">
+    <div class="container footer-content">
+      <div>
+        <strong>MFZBag.</strong>
+        <p>Tas harian dengan desain sederhana.</p>
+      </div>
+      <div>
+        <p>WhatsApp: ISI-NOMOR-WA</p>
+        <p>Email: ISI-EMAIL</p>
+      </div>
+      <p class="copyright">&copy; 2026 MFZBag. Seluruh hak dilindungi.</p>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

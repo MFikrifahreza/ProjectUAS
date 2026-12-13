@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "name": "Ransel Kanvas Laptop 15\"",
+    "category": "Ransel",
+    "price": 285000,
+    "desc": "Ransel kanvas water-repellent dengan kompartemen laptop hingga 15 inci.",
+    "image": "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?auto=format&fit=crop&w=600&q=80"
+  },
+  {
+    "id": 2,
+    "name": "Tote Bag Kanvas Resleting",
+    "category": "Tote Bag",
+    "price": 145000,
+    "desc": "Tote bag cotton twill tebal dengan resleting utama dan saku dalam.",
+    "image": "https://images.unsplash.com/photo-1544816155-12df9643f363?auto=format&fit=crop&w=600&q=80"
+  },
+  {
+    "id": 3,
+    "name": "Sling Bag Ringkas",
+    "category": "Sling Bag",
+    "price": 165000,
+    "desc": "Tas selempang kecil untuk dompet, ponsel, dan barang harian lainnya.",
+    "image": "https://images.unsplash.com/photo-1548036328-c9fa89d128fa?auto=format&fit=crop&w=600&q=80"
+  },
+  {
+    "id": 4,
+    "name": "Tas Kerja Kulit Sintetis",
+    "category": "Tas Kerja",
+    "price": 375000,
+    "desc": "Tas kerja kulit sintetis dengan tali selempang yang bisa dilepas.",
+    "image": "https://images.unsplash.com/photo-1590874103328-eac38a683ce7?auto=format&fit=crop&w=600&q=80"
+  },
+  {
+    "id": 5,
+    "name": "Ransel Rolltop",
+    "category": "Ransel",
+    "price": 320000,
+    "desc": "Ransel rolltop dengan kapasitas yang bisa disesuaikan, cocok untuk kuliah dan perjalanan singkat.",
+    "image": "https://images.unsplash.com/photo-1622560480605-d83c853bc5c3?auto=format&fit=crop&w=600&q=80"
+  },
+  {
+    "id": 6,
+    "name": "Crossbody Magnetik",
+    "category": "Sling Bag",
+    "price": 155000,
+    "desc": "Tas crossbody dengan kancing magnetik dan tali nilon.",
+    "image": "https://images.unsplash.com/photo-1591561954557-26941169b49e?auto=format&fit=crop&w=600&q=80"
+  }
+]

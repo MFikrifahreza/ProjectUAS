@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Keranjang & Pemesanan — MFZBag</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+</head>
+<body>
+
+  <header class="navbar">
+    <div class="container nav-content">
+      <a href="index.html" class="brand">MFZ<span>Bag.</span></a>
+      <nav aria-label="Navigasi Utama">
+        <ul class="nav-links">
+          <li><a href="index.html">Katalog</a></li>
+          <li><a href="keranjang.html" class="active">Keranjang <span id="cart-badge" class="badge">0</span></a></li>
+          <li><a href="riwayat.html">Riwayat Pesanan</a></li>
+          <li><a href="#kontak">Kontak</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container page-content">
+    <div class="page-title">
+      <h1>Keranjang Belanja</h1>
+      <p>Periksa kembali daftar tas pilihanmu sebelum melanjutkan ke pemesanan.</p>
+      <a href="index.html" class="back-link">← Lanjut Belanja</a>
+    </div>
+
+    <div class="checkout-layout">
+      <section class="card-panel" aria-labelledby="cart-heading">
+        <h2 id="cart-heading" class="panel-title">Daftar Produk Dipilih</h2>
+        <div id="cart-items-container"></div>
+      </section>
+
+      <aside class="card-panel">
+        <h2 class="panel-title">Ringkasan & Data Pengiriman</h2>
+
+        <div class="summary-box">
+          <div class="summary-row">
+            <span>Subtotal Produk</span>
+            <span id="summary-subtotal">Rp 0</span>
+          </div>
+          <div class="summary-row">
+            <span>Ongkos Kirim</span>
+            <span id="summary-shipping">Rp 0</span>
+          </div>
+          <div class="summary-row total">
+            <span>Total Bayar</span>
+            <span id="summary-total">Rp 0</span>
+          </div>
+        </div>
+
+        <form id="checkout-form" novalidate>
+          <div class="form-group">
+            <label for="customer-name">Nama Lengkap Penerima *</label>
+            <input type="text" id="customer-name" placeholder="Contoh: Budi Santoso">
+            <small class="error-msg" id="error-name"></small>
+          </div>
+
+          <div class="form-group">
+            <label for="customer-email">Email *</label>
+            <input type="email" id="customer-email" placeholder="Contoh: budi@email.com">
+            <small class="error-msg" id="error-email"></small>
+          </div>
+
+          <div class="form-group">
+            <label for="customer-phone">Nomor WhatsApp *</label>
+            <input type="tel" id="customer-phone" placeholder="Contoh: 081234567890">
+            <small class="error-msg" id="error-phone"></small>
+          </div>
+
+          <div class="form-group">
+            <label for="shipping-method">Metode Pengiriman *</label>
+            <select id="shipping-method">
+              <option value="">-- Pilih Kurir --</option>
+              <option value="Reguler">J&T / JNE Reguler (2-3 Hari)</option>
+              <option value="Express">SiCepat Express (1 Hari)</option>
+              <option value="Instant">GoSend / GrabExpress Instant</option>
+            </select>
+            <small class="error-msg" id="error-shipping"></small>
+          </div>
+
+          <div class="form-group">
+            <label for="customer-address">Alamat Lengkap Pengiriman *</label>
+            <textarea id="customer-address" rows="3" placeholder="Nama jalan, nomor rumah, kecamatan, kota..."></textarea>
+            <small class="error-msg" id="error-address"></small>
+          </div>
+
+          <button type="submit" id="checkout-btn" class="btn btn-primary btn-block">Buat Pesanan Sekarang</button>
+        </form>
+      </aside>
+    </div>
+  </main>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <footer class="footer" id="kontak">
+    <div class="container footer-content">
+      <div>
+        <strong>MFZBag.</strong>
+        <p>Tas harian dengan desain sederhana.</p>
+      </div>
+      <div>
+        <p>WhatsApp: ISI-NOMOR-WA</p>
+        <p>Email: ISI-EMAIL</p>
+      </div>
+      <p class="copyright">&copy; 2026 MFZBag. Seluruh hak dilindungi.</p>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
